@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!------Check Positive or Negative or zero------->
+    <h2>Check Positive or Negative or Zero</h2>
+    <p id="demo"></p>
+    <script>
+        let num=-5;
+        let result;
+            if(num>10){
+                result="number is positive";
+            }else if(num<0){
+                    result="number is negative";
+                }else{
+                    result="number is zero";
+                }
+            document.getElementById("demo").innerHTML=result;
+        </script>
+        <hr>
+<!---Grade calculator-->
+<h2>Grade Calculator</h2>
+    <p id="demo1"></p>
+    <script>
+        let marks="89";
+        let result1;
+                if(marks>75){
+                    result1="Grade A";
+                }else if(marks>=60 && marks<=75){
+                    result1="Grade B";
+                }
+                else{
+                    result1="Grade C";
+                }
+        document.getElementById("demo1").innerHTML=result1;
+    </script>
+     <hr>
+    <!-----------Stop loop at first negative number---------->
+    <h2>Stop loop at first negative number(Using break statement)</h2>
+    <p id="demo2"></p>
+    <script>
+        let arr=[5,10,15,-2,20];
+        let result2=" ";
+        for(let i=0;i<arr.length;i++){
+            if(arr[i]<0){
+                break;
+            }
+            result2+=arr[i]+" ";
+        }
+        document.getElementById('demo2').innerHTML=result2;
+    </script>
+     <hr>
+    <!------------skip even numbers-------------------------------->
+    <h2>Skip even numbers (using continue statement)</h2>
+    <p id="demo3"></p>
+    <script>
+        let arr1=[1,2,3,4,5,6];
+        let result3=" ";
+        for(let i=0;i<arr1.length;i++){
+            if(arr1[i]%2===0){
+                continue;
+            }
+            result3+=arr1[i]+" ";
+        }
+         document.getElementById('demo3').innerHTML=result3;
+    </script>
+     <hr>
+</body>
+</html>
